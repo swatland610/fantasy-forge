@@ -39,7 +39,7 @@ cd dbt && dbt test
 python scripts/init_db.py
 
 # Jupyter for exploration
-jupyter notebook notebooks/explore.ipynb
+uv run --with jupyter jupyter notebook notebooks/explore.ipynb
 
 # Run main entry point
 python main.py
